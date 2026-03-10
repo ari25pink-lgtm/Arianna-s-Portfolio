@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NannaBanana | Student Portfolio</title>
+    <meta name="description"
+        content="Portfolio of NannaBanana (Ari), featuring Python exercises and a cozy, natural aesthetic.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Playfair Display for headings, Inter for body -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="particle-container"></div>
+
+    <header class="glass-header">
+        <nav>
+            <div class="logo">NB</div>
+            <ul>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#exercises">Exercises</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Profile Section -->
+        <section id="profile" class="profile-section">
+            <div class="glass-card profile-card">
+                <div class="profile-image-container">
+                    <img id="profile-img"
+                        src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200&h=200"
+                        alt="Profile Picture">
+                    <label for="img-upload" class="upload-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="17 8 12 3 7 8" />
+                            <line x1="12" y1="3" x2="12" y2="15" />
+                        </svg>
+                    </label>
+                    <input type="file" id="img-upload" accept="image/*" hidden>
+                </div>
+                <div class="profile-info">
+                    <h1 id="user-name" contenteditable="true" spellcheck="false">NannaBanana (Ari)</h1>
+                    <p id="user-degree" contenteditable="true" spellcheck="false">Student in [12A]</p>
+                    <div class="edit-hint">Click to edit &bull; Autosaves</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exercises Section -->
+        <section id="exercises" class="exercises-section">
+            <h2 class="section-title">Coding Exercises</h2>
+            <div class="grid-container">
+                <!-- Fibonacci Sequence Feature -->
+                <div class="glass-card feature-card" id="fibonacci-feature">
+                    <div class="card-content">
+                        <h3>Fibonacci Generator</h3>
+                        <p class="card-desc">Generate the first 'n' terms of the Fibonacci sequence.</p>
+
+                        <div class="interactive-area">
+                            <div class="input-group">
+                                <label for="fib-n">Number of terms (n):</label>
+                                <input type="number" id="fib-n" min="1" max="50" value="7">
+                                <button id="generate-fib">Generate</button>
+                            </div>
+                            <div id="fib-output" class="result-display">0, 1, 1, 2, 3, 5, 8</div>
+                        </div>
+
+                        <div class="code-section">
+                            <button class="toggle-code">Show Python Source</button>
+                            <pre class="code-block hidden"><code>def fibonacci(n):
+    sequence = [0, 1]
+    while len(sequence) < n:
+        sequence.append(sequence[-1] + sequence[-2])
+    return sequence[:n]
+
+# Example usage:
+n = 7
+print(fibonacci(n))
+# Output: [0, 1, 1, 2, 3, 5, 8]</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placeholder Cards for future exercises -->
+                <div class="glass-card exercise-card">
+                    <div class="card-content">
+                        <h3>String Reversal</h3>
+                        <p class="card-desc">Coming soon: A Python script to reverse any given string.</p>
+                        <span class="tag">Python</span>
+                    </div>
+                </div>
+
+                <div class="glass-card exercise-card">
+                    <div class="card-content">
+                        <h3>Prime Checker</h3>
+                        <p class="card-desc">Coming soon: Efficiently checking if a number is prime.</p>
+                        <span class="tag">Math</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <p>&copy; 2024 NannaBanana. Handcrafted with care.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
